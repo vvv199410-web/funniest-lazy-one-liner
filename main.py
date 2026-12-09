@@ -1,15 +1,13 @@
 """The Funniest Lazy One-Liner: write it to /output/entry.txt.
 
-The line (Gemini round 2): three episodes of a Polish baking
-show without subtitles, because the remote landed two inches
-past my longest toe.
+The line (Gemini round 3): the smartwatch offers to log a coma.
 """
 
 import os
 
-# Round 2: the two-inch gap is the whole tragedy; no rescue attempt.
+# Round 3: the smartwatch's offer is the whole joke; the couch stays.
 ENTRY = (
-    "I watched three episodes of a Polish baking show without subtitles because the remote landed two inches past my longest toe."
+    "I've been on the couch so long my smartwatch just asked if I wanted to log a coma."
 )
 
 
@@ -17,7 +15,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 200 characters, not only whitespace."""
     assert 1 <= len(text) <= 200, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
-    assert "longest toe" in text, "the punchline is the two-inch gap"
+    assert "smartwatch" in text, "the smartwatch's offer is the punchline"
 
 
 # Written exactly as validated; the effort stops there, fittingly.

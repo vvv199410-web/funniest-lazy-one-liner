@@ -19,6 +19,7 @@ def validate(text):
 
 
 # Written exactly as validated; the effort stops there, fittingly.
+# No trailing newline is added: the line ends where the joke ends.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)

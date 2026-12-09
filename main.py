@@ -1,7 +1,7 @@
 """The Funniest Lazy One-Liner: write it to /output/entry.txt.
 
-The line: standing up to change the channel would burn the calories
-budgeted for tomorrow's nap.
+The line: not avoiding work — in an energy-saving mode so deep that
+even my ambitions agreed to load at a more convenient time.
 """
 
 import os
@@ -15,6 +15,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 200 characters, not only whitespace."""
     assert 1 <= len(text) <= 200, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
+    assert "energy-saving mode" in text, "the punchline is the power-saving alibi"
 
 
 def main():

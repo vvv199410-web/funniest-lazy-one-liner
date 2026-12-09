@@ -6,6 +6,7 @@ deadlines marinate until panic provides the necessary seasoning.
 
 import os
 
+# Second pass: "seasoning" completes the marinade metaphor; no extra setup.
 ENTRY = (
     "I don't procrastinate; I just let my deadlines marinate until panic provides the necessary seasoning."
 )

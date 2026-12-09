@@ -20,6 +20,7 @@ def validate(text):
     assert "longest toe" in text, "the punchline is the two-inch gap"
 
 
+# Written exactly as validated; the effort stops there, fittingly.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
